@@ -1,0 +1,62 @@
+[
+  {
+    "image": "fig01_scene_stages.png",
+    "source": "fig01_scene_stages.pdf",
+    "source_sha256": "6e9a29be90ffee477ec8a5e8cd234a93d62512321136ca64a416063dda07829e",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "fig02_endpoint_approach.png",
+    "source": "fig02_endpoint_approach.pdf",
+    "source_sha256": "f5bfebe3cf5dd2cbee22fb5923431e2fc7eeaefec4d8a69261e8cfcc5ec61fc8",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "fig04_deployment_geometry.png",
+    "source": "fig04_deployment_geometry.pdf",
+    "source_sha256": "3fd9fca7c8728751570d4c4dadbb94706e176ae4b4f90d479b326c8c3904abde",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "fig05_common_response.png",
+    "source": "fig05_common_response.pdf",
+    "source_sha256": "3a36a4d1d23483f5f5e2a7b7b61ab17f5d328f8d4fa35a5549a487b38001d4af",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "fig06_capture_geometry.png",
+    "source": "fig06_capture_geometry.pdf",
+    "source_sha256": "05b95f83aaabd302ca6ab55b203b19bad4905f0fe41aa02cd3404ec3eae15b5a",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "sim01_deployment_map.png",
+    "source": "sim01_deployment_map.pdf",
+    "source_sha256": "b3de9e0a5b504eb28c14e0f00f91565a146edf428d9b605fac03e2083b770a02",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "sim02_directional_coverage.png",
+    "source": "sim02_directional_coverage.pdf",
+    "source_sha256": "22e0944a5d17499f2c7122a658e59320031472292e6c551dd202c951642e1b8f",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "sim03_parameter_map.png",
+    "source": "sim03_parameter_map.pdf",
+    "source_sha256": "75d3ed94f391f658e32289fb93cd34875f47743bcd3e22ec81f1a7b02181ef49",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "sim04_multistage_sequence.png",
+    "source": "sim04_multistage_sequence.pdf",
+    "source_sha256": "690961862689c857487489c05128bd9f7e51f66f9a4c16830dfd194478f8bf6f",
+    "rendering": "PDF page rendered without geometry or label changes"
+  },
+  {
+    "image": "sim05_response_comparison.png",
+    "source": "sim05_response_comparison.pdf",
+    "source_sha256": "d3a3b1be685a60556b21aa9570fa9c2969c65a10fa8831da0bd9b8747f727528",
+    "rendering": "PDF page rendered without geometry or label changes"
+  }
+]
