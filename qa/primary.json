@@ -1,0 +1,1190 @@
+{
+  "params": {
+    "v": 0.414,
+    "rt": 0.27,
+    "ra": 0.128,
+    "b": 0.116,
+    "m": 1.135
+  },
+  "best": {
+    "rho": 0.742948553119582,
+    "direct": {
+      "c": 1.064053350747255,
+      "eta": 0.5309866351119852,
+      "rho": 0.742948553119582,
+      "R": 1.0411378240769251,
+      "d": 0.9330165833661358,
+      "omega": 0.0695265770633643,
+      "L": 0.5528071882199876,
+      "M": 0.7455640896232342,
+      "theta": 0.6340604387876196,
+      "H": 0.7035870158509839,
+      "F": 1.5171765302016489,
+      "P": 0.24146614432460267,
+      "far": 0.7034433688576963,
+      "far_eta": 0.008153490140411307,
+      "psi": 0.8054360242102537,
+      "p": [
+        0.5147124318259204,
+        0.5357645612639264
+      ],
+      "constraints": {
+        "radius": 0.1665281088323275,
+        "connected": 0.5645338617242553,
+        "far_sector": 1.2975717330129926,
+        "defender_clearance": 0.0739824166338642,
+        "waiting_sensing": 0.17018827095734315,
+        "final_approach": 0.026831790190639998,
+        "disk_clearance": 0.0069833012119439285,
+        "endpoint_budget": 0.18745249374290163
+      }
+    },
+    "bypass": {
+      "state": {
+        "c": 1.0640533481276095,
+        "eta": 0.5196788969042866,
+        "rho": 0.742948553119582,
+        "R": 1.0409909096177974,
+        "d": 0.9320596795585621,
+        "omega": 0.06825138397109023,
+        "L": 0.5531620540632914,
+        "M": 0.7459189554665379,
+        "theta": 0.635316788382107,
+        "H": 0.7035681723531972,
+        "F": 1.5171451171797574,
+        "P": 0.24146114478689118,
+        "far": 0.7037706085121169,
+        "far_eta": 0.00815976411409304,
+        "psi": 0.805417180712467,
+        "p": [
+          0.5147225274128628,
+          0.535754862186238
+        ],
+        "constraints": {
+          "radius": 0.1665281088323275,
+          "connected": 0.5670654044110168,
+          "far_sector": 1.2988469261052666,
+          "defender_clearance": 0.07493932044143795,
+          "waiting_sensing": 0.17004135649821542,
+          "final_approach": 0.03260836738072995,
+          "disk_clearance": 0.006983303831589318,
+          "endpoint_budget": 0.1861407240920242
+        }
+      },
+      "extra": 0.00815663125346787,
+      "distance": 0.7037844027134306
+    },
+    "H": 0.7035870158509839,
+    "W": 1.5171796713147054,
+    "p": [
+      0.5147124318259204,
+      0.5357645612639264
+    ],
+    "psi": 0.8054360242102537
+  },
+  "old": {
+    "W": 1.4427902881584824,
+    "reference_W": 1.4426001636156525,
+    "gain_pp": 0.0030259260794475123,
+    "radius": 0.7065652310872268,
+    "angle": 0.7673807197445845,
+    "p": [
+      0.5085373088389245,
+      0.49053463822671134
+    ],
+    "reference_p": [
+      0.5147972297501935,
+      0.49666914790840855
+    ]
+  },
+  "common": {
+    "p": [
+      0.5147124318259204,
+      0.5357645612639264
+    ],
+    "y": [
+      0.617952766793689,
+      0.3953089594568119
+    ],
+    "R_s": 0.7697803433102219,
+    "A0": 0.19538406513556836,
+    "B": [
+      0.5505348903309693,
+      0.5501800244876656
+    ],
+    "D": [
+      [
+        0.9315336743878996,
+        -0.0313090999581304
+      ],
+      [
+        0.9193489258170967,
+        0.1591147304154077
+      ]
+    ],
+    "tep": 0.19538406513556836,
+    "slack": [
+      0.021067276376551314,
+      0.021067276376555588,
+      0.16726050486699312,
+      0.03620362924767562
+    ],
+    "results": [
+      {
+        "branch": -1,
+        "event_time": 0.7459189554665376,
+        "start": 0.21645134151212397,
+        "minimum_predetection_gap": 5.273559366969494e-16,
+        "runs": [
+          {
+            "mode": 0.0,
+            "event": "capture",
+            "duration": 0.09566654770251755,
+            "target_margin": 0.0013849588689529568,
+            "surveillance_margin": 0.22900909038220263,
+            "separation": 9.215718466126788e-18,
+            "nesting_violation": 2.1510571102112408e-15,
+            "collision": false
+          },
+          {
+            "mode": 5.0,
+            "event": "capture",
+            "duration": 0.09757743019975339,
+            "target_margin": 0.0007537700015529669,
+            "surveillance_margin": 0.22900909038220263,
+            "separation": 1.3010426069826053e-18,
+            "nesting_violation": 2.0816681711721685e-16,
+            "collision": false
+          },
+          {
+            "mode": -5.0,
+            "event": "capture",
+            "duration": 0.09406717695504294,
+            "target_margin": 0.002201038901641361,
+            "surveillance_margin": 0.22900909038220263,
+            "separation": 8.131516293641283e-18,
+            "nesting_violation": 1.942890293094024e-16,
+            "collision": false
+          },
+          {
+            "mode": "outward",
+            "event": "capture",
+            "duration": 0.20668683352997957,
+            "target_margin": 0.04099090961779739,
+            "surveillance_margin": 0.1434407413007861,
+            "separation": 7.37257477290143e-18,
+            "nesting_violation": 5.1486592766991635e-15,
+            "collision": false
+          },
+          {
+            "mode": "tangent",
+            "event": "capture",
+            "duration": 0.11145212142355228,
+            "target_margin": 0.040990909617796945,
+            "surveillance_margin": 0.22900909038220196,
+            "separation": 2.4882439858542327e-17,
+            "nesting_violation": 0.0,
+            "collision": false
+          },
+          {
+            "mode": "switching",
+            "event": "capture",
+            "duration": 0.13289269432265258,
+            "target_margin": 0.04099090961779739,
+            "surveillance_margin": 0.22366781143733028,
+            "separation": 1.734723475976807e-18,
+            "nesting_violation": 1.5265566588595902e-16,
+            "collision": false
+          },
+          {
+            "mode": "oscillating",
+            "event": "capture",
+            "duration": 0.13004442741228386,
+            "target_margin": 0.028757029647846766,
+            "surveillance_margin": 0.22143982559217745,
+            "separation": 2.7647155398380363e-18,
+            "nesting_violation": 0.0,
+            "collision": false
+          }
+        ],
+        "record": {
+          "phi": -1e-30,
+          "T": 0.7459189554665376,
+          "A": [
+            1.0355963611502226,
+            -0.10584068536865711
+          ],
+          "D": [
+            0.9315336743878996,
+            -0.0313090999581304
+          ],
+          "e": [
+            0.8129897403306487,
+            -0.5822780110197399
+          ],
+          "wait": 0.04213455275310707,
+          "reach_margin": 0.04213455275310707,
+          "R": 1.0409909096177974,
+          "C": [
+            1.0571216352984467,
+            -0.12125747748289097
+          ]
+        }
+      },
+      {
+        "branch": 1,
+        "event_time": 0.745564089623234,
+        "start": 0.3626445700025615,
+        "minimum_predetection_gap": 5.273559366969494e-16,
+        "runs": [
+          {
+            "mode": 0.0,
+            "event": "capture",
+            "duration": 0.09589642494256014,
+            "target_margin": 0.001436704150703072,
+            "surveillance_margin": 0.2288621759230749,
+            "separation": 4.119968255444917e-18,
+            "nesting_violation": 2.275957200481571e-15,
+            "collision": false
+          },
+          {
+            "mode": 5.0,
+            "event": "capture",
+            "duration": 0.09784823611687848,
+            "target_margin": 0.0007890316431593547,
+            "surveillance_margin": 0.2288621759230749,
+            "separation": 8.72782748850831e-18,
+            "nesting_violation": 5.551115123125783e-17,
+            "collision": false
+          },
+          {
+            "mode": -5.0,
+            "event": "capture",
+            "duration": 0.09425711538570662,
+            "target_margin": 0.0022696409178244448,
+            "surveillance_margin": 0.2288621759230749,
+            "separation": 3.903127820947816e-18,
+            "nesting_violation": 2.498001805406602e-16,
+            "collision": false
+          },
+          {
+            "mode": "outward",
+            "event": "capture",
+            "duration": 0.20619137607290025,
+            "target_margin": 0.04113782407692512,
+            "surveillance_margin": 0.14349894622888937,
+            "separation": 7.535205098774256e-18,
+            "nesting_violation": 4.538036613155327e-15,
+            "collision": false
+          },
+          {
+            "mode": "tangent",
+            "event": "capture",
+            "duration": 0.1109809965265575,
+            "target_margin": 0.04113782407692357,
+            "surveillance_margin": 0.22886217592307467,
+            "separation": 3.903127820947816e-18,
+            "nesting_violation": 0.0,
+            "collision": false
+          },
+          {
+            "mode": "switching",
+            "event": "capture",
+            "duration": 0.129958354997464,
+            "target_margin": 0.04113782407692512,
+            "surveillance_margin": 0.22350963833282345,
+            "separation": 1.0842021724855044e-18,
+            "nesting_violation": 1.942890293094024e-16,
+            "collision": false
+          },
+          {
+            "mode": "oscillating",
+            "event": "capture",
+            "duration": 0.13558498018449242,
+            "target_margin": 0.03256359325992131,
+            "surveillance_margin": 0.21746221585241177,
+            "separation": 6.342582709040201e-18,
+            "nesting_violation": 0.0,
+            "collision": false
+          }
+        ],
+        "record": {
+          "phi": 1e-30,
+          "T": 0.745564089623234,
+          "A": [
+            1.0357425142797718,
+            0.10585562260480487
+          ],
+          "D": [
+            0.9193489258170967,
+            0.1591147304154077
+          ],
+          "e": [
+            0.9093249098646495,
+            -0.41608677977033465
+          ],
+          "wait": 0.1927569014032462,
+          "reach_margin": 0.1927569014032462,
+          "R": 1.0411378240769251,
+          "C": [
+            1.0598184244710678,
+            0.09483902355108792
+          ]
+        }
+      }
+    ]
+  },
+  "direct_runs": [
+    {
+      "phi": 0.12684900835926977,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041506992972,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 1.1926223897340549e-18,
+      "nesting_violation": 6.50868248186498e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09784823611687847,
+      "target_margin": 0.0007890316431435895,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 3.198396408832238e-18,
+      "nesting_violation": 6.231126725708691e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09425711538570661,
+      "target_margin": 0.0022696409178086796,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 1.0644263248593688e-14,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041506992972,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 6.50868248186498e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290025,
+      "target_margin": 0.041137824076925344,
+      "surveillance_margin": 0.1434989462288807,
+      "separation": 4.553649124439119e-18,
+      "nesting_violation": 1.2032042029375134e-14,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.1109809965265575,
+      "target_margin": 0.04113782407692468,
+      "surveillance_margin": 0.22886217592307445,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.13143184193641755,
+      "target_margin": 0.041137824076925344,
+      "surveillance_margin": 0.2234870294517195,
+      "separation": 2.1421463236061256e-18,
+      "nesting_violation": 8.881784197001252e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.1326893535185651,
+      "target_margin": 0.03071124354560828,
+      "surveillance_margin": 0.21920449071482406,
+      "separation": 8.185726402265558e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.12684900835926977,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.10385311715042628,
+      "target_margin": 0.00010001120140556985,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 7.48099499014998e-18,
+      "nesting_violation": 8.409939411535561e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507001854,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 9.75781955236954e-19,
+      "nesting_violation": 5.814793091474257e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09784823611687847,
+      "target_margin": 0.0007890316431489186,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.077306185017008e-18,
+      "nesting_violation": 9.020562075079397e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09425711538570661,
+      "target_margin": 0.0022696409178128985,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 5.637851296924623e-18,
+      "nesting_violation": 4.829470157119431e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256015,
+      "target_margin": 0.0014367041506999634,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.228388472693467e-18,
+      "nesting_violation": 5.828670879282072e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290025,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.1434989462288827,
+      "separation": 4.824699667560495e-18,
+      "nesting_violation": 9.534040223968532e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.11098099652655753,
+      "target_margin": 0.0411378240769249,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 1.3010426069826053e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.13143183717545243,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348703185492536,
+      "separation": 7.37257477290143e-18,
+      "nesting_violation": 7.632783294297951e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.13268935351856512,
+      "target_margin": 0.030711243545608946,
+      "surveillance_margin": 0.21920449071482273,
+      "separation": 2.6020852139652106e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.32073101288812234,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.10385311715042636,
+      "target_margin": 0.00010001120140912256,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 3.913536161803677e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507097333,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 9.75781955236954e-19,
+      "nesting_violation": 1.3877787807814457e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09784823611687847,
+      "target_margin": 0.0007890316431515831,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.077306185017008e-18,
+      "nesting_violation": 1.249000902703301e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09425711538570662,
+      "target_margin": 0.0022696409178182275,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 1.6653345369377348e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507097333,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 1.3877787807814457e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290025,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.1434989462289038,
+      "separation": 7.589415207398531e-18,
+      "nesting_violation": 1.1102230246251565e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.11098099652655755,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.228862175923074,
+      "separation": 3.3610267347050637e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.13143184445106199,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348702858361502,
+      "separation": 5.041540102057596e-18,
+      "nesting_violation": 1.249000902703301e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.1326893535185651,
+      "target_margin": 0.030711243545609168,
+      "surveillance_margin": 0.21920449071482295,
+      "separation": 6.613633252161577e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.514613017416975,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.10385311715042636,
+      "target_margin": 0.0001000112014077903,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 5.342948306008566e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150708401,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 1.1926223897340549e-18,
+      "nesting_violation": 1.6653345369377348e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09784823611687847,
+      "target_margin": 0.0007890316431475863,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.077306185017008e-18,
+      "nesting_violation": 1.6930901125533637e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09425711538570661,
+      "target_margin": 0.002269640917824667,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 5.637851296924623e-18,
+      "nesting_violation": 2.498001805406602e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256015,
+      "target_margin": 0.001436704150708401,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.228388472693467e-18,
+      "nesting_violation": 1.6653345369377348e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.2061913760729003,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.14349894622890047,
+      "separation": 1.0842021724855044e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.11098099652655749,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22886217592307445,
+      "separation": 5.312590645178972e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.1314318419828868,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348702964632317,
+      "separation": 2.4936649967166602e-18,
+      "nesting_violation": 6.938893903907228e-17,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.1326893535185651,
+      "target_margin": 0.030711243545609168,
+      "surveillance_margin": 0.2192044907148234,
+      "separation": 3.469446951953614e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.7084950219458275,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.10385311715042642,
+      "target_margin": 0.00010001120141689412,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 2.168404344971009e-18,
+      "nesting_violation": 1.8041124150158794e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507010736,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 9.75781955236954e-19,
+      "nesting_violation": 3.733124920302089e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09425711538570661,
+      "target_margin": 0.0022696409178184496,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 5.637851296924623e-18,
+      "nesting_violation": 1.6653345369377348e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09784823611687847,
+      "target_margin": 0.0007890316431489186,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.077306185017008e-18,
+      "nesting_violation": 1.249000902703301e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507010736,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 2.0599841277224584e-18,
+      "nesting_violation": 3.733124920302089e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290008,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.14349894622888493,
+      "separation": 6.613633252161577e-18,
+      "nesting_violation": 9.450773497121645e-15,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.17431744660800452,
+      "target_margin": 0.0411378240769249,
+      "surveillance_margin": 0.22886217592307445,
+      "separation": 4.228388472693467e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.1314318401172034,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348703021550698,
+      "separation": 2.710505431213761e-19,
+      "nesting_violation": 6.938893903907228e-16,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.14987206672947945,
+      "target_margin": 0.030711272868200634,
+      "surveillance_margin": 0.21796843797507726,
+      "separation": 8.59772322781005e-17,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 0.90237702647468,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.10385311715042636,
+      "target_margin": 0.00010001120141023279,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.0357660829594124e-18,
+      "nesting_violation": 3.0531133177191805e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703294,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 9.75781955236954e-19,
+      "nesting_violation": 1.4432899320127035e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09425711538570661,
+      "target_margin": 0.0022696409178188937,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 5.637851296924623e-18,
+      "nesting_violation": 1.5265566588595902e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09784823611687847,
+      "target_margin": 0.000789031643150917,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.077306185017008e-18,
+      "nesting_violation": 1.3877787807814457e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703294,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.144186300207963e-18,
+      "nesting_violation": 1.4432899320127035e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290025,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.14349894622889225,
+      "separation": 7.209944447028604e-18,
+      "nesting_violation": 3.1086244689504383e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.17431744660800452,
+      "target_margin": 0.04113782407692468,
+      "surveillance_margin": 0.22886217592307467,
+      "separation": 6.396792817664476e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.13143183992803964,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348703000653347,
+      "separation": 5.583641188300348e-18,
+      "nesting_violation": 5.273559366969494e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.14987206672947945,
+      "target_margin": 0.0307112728682013,
+      "surveillance_margin": 0.21796843797507703,
+      "separation": 8.624828282122188e-17,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 1.0962590310035325,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.1038531171504264,
+      "target_margin": 0.00010001120140867847,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 4.690692279041286e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507008516,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 4.218847493575595e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09425711538570662,
+      "target_margin": 0.0022696409178242227,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 1.8041124150158794e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09784823611687848,
+      "target_margin": 0.0007890316431535815,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.72782748850831e-18,
+      "nesting_violation": 2.498001805406602e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507008516,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 4.218847493575595e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290025,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.14349894622888448,
+      "separation": 8.131516293641283e-18,
+      "nesting_violation": 9.534040223968532e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.17431744660800452,
+      "target_margin": 0.04113782407692468,
+      "surveillance_margin": 0.22886217592307379,
+      "separation": 1.1926223897340549e-18,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.13143184412456646,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348702864399672,
+      "separation": 2.5478751053409354e-18,
+      "nesting_violation": 6.800116025829084e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.14987206672947945,
+      "target_margin": 0.030711272868200634,
+      "surveillance_margin": 0.2179684379750768,
+      "separation": 8.64109131470947e-17,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 1.2901410355323852,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.10385311715042636,
+      "target_margin": 0.00010001120141023279,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 3.1363800445660672e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": 0.0,
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507115097,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 9.75781955236954e-19,
+      "nesting_violation": 2.0816681711721685e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": 5.0,
+      "event": "capture",
+      "duration": 0.09425711538570662,
+      "target_margin": 0.0022696409178122323,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 3.903127820947816e-18,
+      "nesting_violation": 6.328271240363392e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": -5.0,
+      "event": "capture",
+      "duration": 0.09784823611687848,
+      "target_margin": 0.0007890316431433675,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 8.72782748850831e-18,
+      "nesting_violation": 6.2727600891321345e-15,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": "inward",
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.0014367041507115097,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 6.505213034913027e-19,
+      "nesting_violation": 2.0816681711721685e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": "outward",
+      "event": "capture",
+      "duration": 0.20619137607290025,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.14349894622890913,
+      "separation": 7.426784881525705e-18,
+      "nesting_violation": 1.249000902703301e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": "tangent",
+      "event": "capture",
+      "duration": 0.17431744660800452,
+      "target_margin": 0.0411378240769249,
+      "surveillance_margin": 0.22886217592307312,
+      "separation": 3.2526065174565133e-19,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": "switching",
+      "event": "capture",
+      "duration": 0.1314318464517676,
+      "target_margin": 0.04113782407692512,
+      "surveillance_margin": 0.22348702788589248,
+      "separation": 3.3068166260807885e-18,
+      "nesting_violation": 1.3877787807814457e-16,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": "oscillating",
+      "event": "capture",
+      "duration": 0.14987206672947945,
+      "target_margin": 0.03071127286820019,
+      "surveillance_margin": 0.2179684379750777,
+      "separation": 9.990923019453923e-17,
+      "nesting_violation": 0.0,
+      "collision": false
+    },
+    {
+      "phi": 1.4840230400612378,
+      "mode": "closest_target",
+      "event": "capture",
+      "duration": 0.1038531171504264,
+      "target_margin": 0.00010001120142133502,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 1.8041124150158794e-16,
+      "collision": false
+    }
+  ],
+  "coverage_grid": [
+    {
+      "n": 3600,
+      "coverage": 1.5184364492350666,
+      "error": 0.0012567779203611629
+    },
+    {
+      "n": 14400,
+      "coverage": 1.517127452296071,
+      "error": -5.2219018634502845e-05
+    },
+    {
+      "n": 57600,
+      "coverage": 1.5172365353743205,
+      "error": 5.686405961502494e-05
+    }
+  ],
+  "sequence": {
+    "phi": 0.07638675626945232,
+    "wait": 0.008959442149261032,
+    "endpoint_sensing": 0.011586605881582663,
+    "endpoint_passage": 0.320765349842936,
+    "mutual_detection": 0.5617666303692488,
+    "capture": 0.6576630553118089,
+    "record": {
+      "phi": 0.07638675626945232,
+      "T": 0.5617666303692488,
+      "A": [
+        1.0357425142797718,
+        0.10585562260480487
+      ],
+      "D": [
+        0.9193489258170967,
+        0.1591147304154077
+      ],
+      "e": [
+        0.9093249098646495,
+        -0.41608677977033465
+      ],
+      "wait": 0.008959442149261032,
+      "reach_margin": 0.008959442149261032,
+      "R": 1.0411378240769251,
+      "C": [
+        1.0598184244710678,
+        0.09483902355108792
+      ]
+    },
+    "result": {
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703072,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 2.275957200481571e-15,
+      "collision": false
+    }
+  },
+  "global_lower": 1.5171796713146857,
+  "global_upper": 1.517362681431281
+}

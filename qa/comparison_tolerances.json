@@ -1,0 +1,65 @@
+[
+  {
+    "tolerance": 1e-08,
+    "old": {
+      "event": "breach",
+      "duration": 0.07875966601079866,
+      "target_margin": 0.0,
+      "surveillance_margin": 0.23739349827152756,
+      "separation": 0.016694926246292104,
+      "nesting_violation": 1.915134717478395e-15,
+      "collision": false
+    },
+    "new": {
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703072,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 2.275957200481571e-15,
+      "collision": false
+    }
+  },
+  {
+    "tolerance": 1e-10,
+    "old": {
+      "event": "breach",
+      "duration": 0.07875966601079866,
+      "target_margin": 0.0,
+      "surveillance_margin": 0.23739349827152756,
+      "separation": 0.016694926246292104,
+      "nesting_violation": 1.915134717478395e-15,
+      "collision": false
+    },
+    "new": {
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703072,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 2.275957200481571e-15,
+      "collision": false
+    }
+  },
+  {
+    "tolerance": 1e-12,
+    "old": {
+      "event": "breach",
+      "duration": 0.07875966601079866,
+      "target_margin": 0.0,
+      "surveillance_margin": 0.23739349827152756,
+      "separation": 0.016694926246292104,
+      "nesting_violation": 1.915134717478395e-15,
+      "collision": false
+    },
+    "new": {
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703072,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 2.275957200481571e-15,
+      "collision": false
+    }
+  }
+]

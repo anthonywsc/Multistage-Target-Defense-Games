@@ -1,0 +1,17 @@
+{
+  "research/adaptive_optimum.py": "35ec250c06c0312c12e9a219193058edd0a83c75362317063a681f43e3cdc317",
+  "research/deployment.py": "dae6e1ddceaf8306b406baa6a31dc9957ea0af58ee294a2a9a5cbee06c8f78fb",
+  "research/direct_envelope.py": "09e8430d287fb7e7f952af6059d92ce57a3ce5cd39a4d90a8d999646103a7ecf",
+  "research/explore.py": "bc0582ce365dd01f99982e3718322cb03325f899d53c10dad0093295a4948c5e",
+  "research/independent_recheck_20261127.py": "a027375417ce668d28d97cb581173cf1bc6e4918ab799511456c28ed085d8f75",
+  "research/interval_bounds.py": "afca5c01c7713cfe76560058e1311e1135168cbf77382a1271cbba43d4325387",
+  "research/model.py": "7a34cd7f007ebc7afcdb2e02c2090d1884b714fb3db58a2938f5d8f14f9e1785",
+  "research/refine.py": "ed6f5f4cebe76190aa82652bf85e409825aaaef9d8c3aeb12fe8590a857b8e05",
+  "research/validate_new.py": "ecd634588dd480c40a97a9219bbec5c648720fe721e912eb13e789b0edf24b0e",
+  "research/verify.py": "a393345f032cfdc60e8067e38c634abf9e4a5e93730966bd25f019cffc02410d",
+  "scripts/certify_revision.py": "07e9d6c29c78207e25107d2f14ec57595cec17fdd4a5d09127c49c004cc75931",
+  "scripts/compact_figures.py": "0092e9930ba1acdc914b225bf8638c066bcbe2389d26efb0abfb9ca5ddb7dc9b",
+  "scripts/experiments.py": "2676d9b3922adea3f370203c7f97c32a9c10223768525a68197116240af5d4ab",
+  "scripts/figures.py": "7f96276a5340a2e0f56dbf2d819ef5a282ab6393606f5bf6f57ef20796261563",
+  "scripts/verify_margin_trajectories.py": "1cf5cdc079b11c2652d124627e5e9c628b6f34cb2fd757c4cad5c4dac897499e"
+}

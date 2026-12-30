@@ -1,0 +1,10 @@
+{
+  "count": 320,
+  "min_target": 0.00010000831143242017,
+  "min_surveillance": 0.1434407413007861,
+  "longest": 0.20668683352997957,
+  "nesting": 1.2032042029375134e-14,
+  "all_capture": true,
+  "collisions": 0,
+  "capture_bound": 0.2184300341296928
+}

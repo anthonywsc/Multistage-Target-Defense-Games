@@ -1,0 +1,31 @@
+{
+  "backend": "Python",
+  "font_tex_pt": 10,
+  "subcaption_tex_pt": 8,
+  "figure8": {
+    "claim": "Selected detection states change the direct and endpoint contributions to guaranteed angular coverage.",
+    "panels": [
+      "physical scene with two covered arcs",
+      "incident-direction intervals and exact component values"
+    ],
+    "width_mm": 155,
+    "height_mm": 65,
+    "archetype": "schematic-led composite"
+  },
+  "figure11": {
+    "claim": "The same obstructed attacker approach and defender deployment yield breach for the fixed-state controller and capture for the selected state.",
+    "panels": [
+      "full collinear scene and its terminal detail",
+      "full selected-state scene and its terminal detail"
+    ],
+    "width_mm": 155,
+    "height_mm": 88,
+    "archetype": "schematic-led composite"
+  },
+  "export": [
+    "PDF",
+    "SVG",
+    "PNG"
+  ],
+  "data_policy": "Read existing verified JSON and trajectory CSV, without changing their values."
+}

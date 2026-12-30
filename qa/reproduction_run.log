@@ -1,0 +1,316 @@
+Running scripts/experiments.py
+PRIMARY {"coverage": 1.5171796713147054, "common_slack": [0.021067276376551314, 0.021067276376555588, 0.16726050486699312, 0.03620362924767562], "direct_runs": 72, "grid": [{"n": 3600, "coverage": 1.5184364492350666, "error": 0.0012567779203611629}, {"n": 14400, "coverage": 1.517127452296071, "error": -5.2219018634502845e-05}, {"n": 57600, "coverage": 1.5172365353743205, "error": 5.686405961502494e-05}]}
+Running research/independent_recheck_20261127.py
+独立四坐标积分完成 80
+独立四坐标积分完成 160
+独立四坐标积分完成 240
+独立四坐标积分完成 320
+{
+  "geometry": {
+    "a": 0.9094766619519095,
+    "ell0": 0.5616505749953878,
+    "M0": 0.7544074763986343,
+    "delta": 0.10184900835926976,
+    "sensing_length_margin": 0.011999999999999997,
+    "sensing_outer_margin": 0.0010876457851812793,
+    "maximum_distance_margin": 0.1550691855532752,
+    "curvature_margin": 3.7569232889867843,
+    "initial_sensing_margin": 0.23252333804809056,
+    "direct": {
+      "R": 1.0411378240769251,
+      "d": 0.9330165833661358,
+      "omega": 0.0695265770633643,
+      "L": 0.5528071882199876,
+      "theta": 0.6340604387876196,
+      "H": 0.7035870158509839,
+      "margins": {
+        "target": 2.7064537167783382e-09,
+        "surveillance": 0.14199330121194392,
+        "obstacle_disk": 0.006983301211943915,
+        "endpoint": 0.0739824166338642,
+        "waiting": 0.17018827095734315,
+        "projection": 0.026831790190639998,
+        "connected": 0.5645338617242553,
+        "angular": 1.2975707330129926
+      }
+    },
+    "bypass": {
+      "R": 1.0409909096177974,
+      "d": 0.9320596795585621,
+      "omega": 0.06825138397109023,
+      "L": 0.5531620540632914,
+      "theta": 0.635316788382107,
+      "H": 0.7035681723531972,
+      "margins": {
+        "target": 8.680832727723641e-11,
+        "surveillance": 0.1419933038315893,
+        "obstacle_disk": 0.006983303831589304,
+        "endpoint": 0.07493932044143795,
+        "waiting": 0.17004135649821542,
+        "projection": 0.03260836738072995,
+        "connected": 0.5670654044110168,
+        "angular": 1.2988459261052667
+      }
+    },
+    "lambda_min_check": 0.5860000000000001,
+    "capture_time_bound": 0.2184300341296928
+  },
+  "grids": [
+    {
+      "n": 3600,
+      "W": 1.5184364492350666,
+      "absolute_error": 0.0012567779203611629,
+      "relative_error": 0.0008283645926207984,
+      "cell_bound": 0.006981317007977318
+    },
+    {
+      "n": 14400,
+      "W": 1.517127452296071,
+      "absolute_error": 5.2219018634502845e-05,
+      "relative_error": 3.441848030382102e-05,
+      "cell_bound": 0.0017453292519943296
+    },
+    {
+      "n": 57600,
+      "W": 1.5172365353743205,
+      "absolute_error": 5.686405961502494e-05,
+      "relative_error": 3.7480109106490756e-05,
+      "cell_bound": 0.0004363323129985824
+    }
+  ],
+  "margin_sensitivity": [
+    {
+      "epsilon_T": 1e-05,
+      "rho": 0.742948553119582,
+      "psi_degrees": 46.16942753794797,
+      "coverage_percent": 24.1585400258927,
+      "interpretation": "Feasible adjusted design with fixed radius and tilt angles, not a fresh global optimum"
+    },
+    {
+      "epsilon_T": 0.0001,
+      "rho": 0.742948553119582,
+      "psi_degrees": 46.14808525971466,
+      "coverage_percent": 24.146664620767865,
+      "interpretation": "Feasible adjusted design with fixed radius and tilt angles, not a fresh global optimum"
+    },
+    {
+      "epsilon_T": 0.001,
+      "rho": 0.742948553119582,
+      "psi_degrees": 45.93461458886098,
+      "coverage_percent": 24.02788958002158,
+      "interpretation": "Feasible adjusted design with fixed radius and tilt angles, not a fresh global optimum"
+    }
+  ],
+  "parameter_scenarios": [
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.04,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.05666666666666667,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.07333333333333333,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.09,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.10666666666666666,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.12333333333333332,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.14,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.15666666666666668,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.17333333333333334,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.19,
+      "coverage_error": 8.881784197001252e-16
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.20666666666666667,
+      "coverage_error": 2.220446049250313e-16
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.22333333333333333,
+      "coverage_error": 4.440892098500626e-16
+    },
+    {
+      "V_A": 0.38,
+      "obstacle_length": 0.24,
+      "coverage_error": 6.661338147750939e-16
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.04,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.05666666666666667,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.07333333333333333,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.09,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.10666666666666666,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.12333333333333332,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.14,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.15666666666666668,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.17333333333333334,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.19,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.20666666666666667,
+      "coverage_error": 6.661338147750939e-16
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.22333333333333333,
+      "coverage_error": 8.881784197001252e-16
+    },
+    {
+      "V_A": 0.397,
+      "obstacle_length": 0.24,
+      "coverage_error": 1.3322676295501878e-15
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.04,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.05666666666666667,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.07333333333333333,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.09,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.10666666666666666,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.12333333333333332,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.14,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.15666666666666668,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.17333333333333334,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.19,
+      "coverage_error": 0.0
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.20666666666666667,
+      "coverage_error": 1.5543122344752192e-15
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.22333333333333333,
+      "coverage_error": 1.7763568394002505e-15
+    },
+    {
+      "V_A": 0.414,
+      "obstacle_length": 0.24,
+      "coverage_error": 4.440892098500626e-16
+    }
+  ],
+  "trajectory_count": 320,
+  "all_capture": true,
+  "maximum_time_absolute_error": 4.906194234211014e-08,
+  "minimum_target_margin": 0.00010000831143153199,
+  "minimum_obstacle_margin": 0.014278715932938946,
+  "seconds": 5.924958599993261
+}
+Running scripts/verify_margin_trajectories.py
+45 clearance-check continuations captured.
+Running scripts/figures.py
+FIGURE maps
+FIGURE intervals
+FIGURE sweep
+FIGURE sequence
+FIGURE comparison
+Reproduction completed. See qa/ and figures/.
