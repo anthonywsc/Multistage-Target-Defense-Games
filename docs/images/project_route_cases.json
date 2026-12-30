@@ -1,0 +1,47 @@
+[
+  {
+    "route": "Direct approach",
+    "phi": 0.7,
+    "detection_time": 0.5528071882199876,
+    "capture_time": 0.6487036131625477,
+    "result": {
+      "event": "capture",
+      "duration": 0.09589642494256007,
+      "target_margin": 0.0014367041507052924,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 6.288372600415926e-18,
+      "nesting_violation": 2.220446049250313e-16,
+      "collision": false
+    }
+  },
+  {
+    "route": "Upper-endpoint bypass",
+    "phi": 0.07638675626945232,
+    "detection_time": 0.5617666303692488,
+    "capture_time": 0.6576630553118089,
+    "result": {
+      "event": "capture",
+      "duration": 0.09589642494256014,
+      "target_margin": 0.001436704150703072,
+      "surveillance_margin": 0.2288621759230749,
+      "separation": 4.119968255444917e-18,
+      "nesting_violation": 2.275957200481571e-15,
+      "collision": false
+    }
+  },
+  {
+    "route": "Lower-endpoint bypass",
+    "phi": -0.0008156631253467871,
+    "detection_time": 0.7410006380077929,
+    "capture_time": 0.8366671857103105,
+    "result": {
+      "event": "capture",
+      "duration": 0.09566654770251756,
+      "target_margin": 0.0013849588689529568,
+      "surveillance_margin": 0.22900909038220263,
+      "separation": 8.890457814381136e-18,
+      "nesting_violation": 2.1371793224034263e-15,
+      "collision": false
+    }
+  }
+]
